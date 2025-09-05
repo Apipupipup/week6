@@ -1,0 +1,46 @@
+
+div{
+    width: 400px;
+    height: 250px;
+    background-color: rgb(0, 0, 0);
+    transition:20px;
+}
+img{
+    height: 220px;
+    padding: 15px;
+    float: left;
+    
+}
+p{
+    color:white
+}
+h3{
+    padding:10px;
+    background-color:rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+div{
+    width: 400px;
+    height: 250px;
+    background-color: rgb(0, 0, 0);
+}
+
+img{
+    height: 220px;
+    padding: 15px;
+    float: left;
+    
+}
+p{
+    color:white
+}
+h3{
+    padding:10px;
+    background-color:rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+body{
+    background-image:url("https://as2.ftcdn.net/jpg/06/07/11/63/1000_F_607116305_KmbAoQU7RcjrqlKHiZQXxSDCR65ifgSV.jpg");
+}
